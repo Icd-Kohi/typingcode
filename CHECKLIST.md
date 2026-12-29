@@ -1,0 +1,11 @@
+- [] Inspect design / architecture / ports
+- [] Isolated build, domain, database, fonts
+- [] Input engine, scoring fixtures, feedback
+- [] Home, library, modes, results
+- [] Auth, persistence, analytics, history, daily
+- [] Server challenges, rankings
+- [] Settings, profiles, insights, achievements, private snippets
+- [] Localization and accessibility
+- [] Browser, responsive, persistence, performance and integration checks
+- [] Documentation and final local deployment
+
