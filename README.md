@@ -3,7 +3,7 @@
 Practice code typing by typing snippets of code.
 
 # Requirements
-
+```
 Node 22
 npm
 JDK 21
@@ -12,3 +12,4 @@ Python 3
 PostgreSQL
 Docker 
 DockerCompose
+```
